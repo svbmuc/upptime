@@ -24,17 +24,19 @@
     "url": "https://reservierung.svbmuc.de",
     "icon": "https://www.suedtiroler-volksbuehne.de/_astro/favicon.hpQXAkAI.svg",
     "slug": "reservierungen",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 710,
-    "timeDay": 878,
-    "timeWeek": 639,
-    "timeMonth": 698,
-    "timeYear": 710,
-    "dailyMinutesDown": {}
+    "time": 698,
+    "timeDay": 509,
+    "timeWeek": 577,
+    "timeMonth": 681,
+    "timeYear": 698,
+    "dailyMinutesDown": {
+      "2026-11-28": 0
+    }
   }
 ]
